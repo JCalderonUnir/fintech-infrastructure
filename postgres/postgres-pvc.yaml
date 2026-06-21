@@ -4,6 +4,7 @@ metadata:
   name: postgres-pvc
   namespace: fintech
 spec:
+  storageClassName: fintech-ebs-sc
   accessModes:
     - ReadWriteOnce
   resources:
